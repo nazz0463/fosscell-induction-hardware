@@ -1,0 +1,11 @@
+
+Cut-off frequency of the RC filter, f = 1/(2πRC) = 1kHz
+
+R * C = 1/(2πf) = 10⁻³/2π
+
+Choosing capacitance C = 10nF, R = (100/2π)kΩ
+
+Component values : 
+
+Capacitance, C = 10 nF
+Resistance, R = 15.9155 kΩ
