@@ -1,0 +1,11 @@
+A 4-bit ripple-carry adder is a circuit that takes two 4-bit numbers as input and gives their sum as output
+
+The basic component is a half-adder which consists of a XOR (^) gate and an AND (&) gate.
+To add two digits A and B, A ^ B gives the corresponding digit of the sum and A & B gives the carry-over value.
+
+If there is a carry-over from a previous addition, it is added to the current digit using another half-adder.
+This combination of half-adders is called a full-adder.
+
+A ripple-carry adder is formed by chaining full-adders so that any carry-over from an addition is added to the 
+the next addition until the final sum is obtianed.
+
